@@ -1,0 +1,79 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to bottom, #f8c6e5, #a0e7e5);
+  color: #333;
+}
+
+header {
+  background-color: white;
+  text-align: center;
+  padding: 30px 10px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  position: relative;
+}
+
+header h1 {
+  color: #ff5fa2;
+  margin: 0;
+}
+
+.logo {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 100px;
+}
+
+nav {
+  background-color: #ffffff;
+  padding: 10px;
+  text-align: center;
+}
+
+nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #007c91;
+  font-weight: bold;
+}
+
+section {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.produto {
+  display: inline-block;
+  width: 200px;
+  margin: 20px;
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  padding: 15px;
+}
+
+.produto img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.botao-contato {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 15px 25px;
+  background-color: #ff5fa2;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  font-size: 16px;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+footer {
+  background-color: #ffffff;
+  color: #777;
+  text-align: center;
+  padding: 15px;
+}
